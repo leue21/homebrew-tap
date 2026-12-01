@@ -1,26 +1,26 @@
 class Bluevia < Formula
   desc "Bluetooth device tooling for headphones and earbuds"
   homepage "https://github.com/leue21/bluevia"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/leue21/bluevia/releases/download/v0.1.0/bluevia-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a30ceebba60dfef649cf8db3f3e74b4d3e6f4e1e3b54b7b3da1920607feb818b"
+      url "https://github.com/leue21/bluevia/releases/download/v0.2.0/bluevia-0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6638bb8cf86914cb3f940c5d8db981e2854ca4d0325d7d6b3333a5129d9eed59"
     end
   end
 
   on_linux do
     depends_on "dbus"
     on_intel do
-      url "https://github.com/leue21/bluevia/releases/download/v0.1.0/bluevia-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7f1212b0fd2767e4da45c7013b22f763c455a74ee45457795f00bbafd01ca43d"
+      url "https://github.com/leue21/bluevia/releases/download/v0.2.0/bluevia-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a8fbce9ea75fb90ef6206ac6049cdcdbbc79f432506c6e0cc7315e30d77a4d14"
     end
     on_arm do
-      url "https://github.com/leue21/bluevia/releases/download/v0.1.0/bluevia-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5954f51b193ba38e8775c0ddfa76f6192882b24b0f107b0cf0539fb338f2c3b2"
+      url "https://github.com/leue21/bluevia/releases/download/v0.2.0/bluevia-0.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "779862116c65460d419787af8a7d754bea45707dccdcb8ebba98bca0f8fc2e29"
     end
   end
 
