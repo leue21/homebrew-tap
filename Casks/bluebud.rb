@@ -1,6 +1,6 @@
 cask "bluebud" do
-  version "0.2.0"
-  sha256 "a834d09a1ffdd48e202c9d44036392ce49775c3f4e31c72a7b9c330fd6533eb8"
+  version "0.3.0"
+  sha256 "1d3cc9628bb28cd54b610a69d25cd8c2b2eb36de894c82f1d0963a2cb4aca77d"
 
   url "https://github.com/leue21/bluevia/releases/download/v#{version}/BlueBud-#{version}-aarch64-apple-darwin.zip"
   name "BlueBud"
