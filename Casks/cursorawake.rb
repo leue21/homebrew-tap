@@ -1,6 +1,6 @@
 cask "cursorawake" do
-  version "0.2.2"
-  sha256 "5dfae0a9da88258327e1176e8e1aedd2e422f3ce50c0f9e91c0e4550a0fe13bb"
+  version "0.2.3"
+  sha256 "8bfc8258b33d06f2a98181a37d76b3029ec71d5d4c475b69282ada29647fe18d"
 
   url "https://github.com/leue21/cursorawake/releases/download/v#{version}/CursorAwake-#{version}-arm64.zip"
   name "CursorAwake"
